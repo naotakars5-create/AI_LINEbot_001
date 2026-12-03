@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Digest 2026-12-04</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="rail"><span class="rail-date">2026.12.04</span></div>
+  <main>
+    <header class="head">
+      <p class="eyebrow">AI DIGEST</p>
+      <h1>12月4日<span class="wd">（金）</span></h1>
+      <p class="lede">今朝の5本。海外の一次情報と国内の動きを、日本語に直して並べています。</p>
+      <p class="legend">
+        <span class="rank" data-level="A">A</span>すぐ使える
+        <span class="rank" data-level="B">B</span>知っておく
+        <span class="rank" data-level="C">C</span>参考
+      </p>
+    </header>
+    
+      <article class="entry" id="n1" style="--n:1">
+        <div class="entry-meta">
+          <span class="rank" data-level="A">A</span>
+          <span class="source">Google AI Blog</span>
+        </div>
+        <p class="original">Introducing mid-conversation instructions in the Gemini API</p>
+        <h2 class="translated">Gemini APIにおける会話途中での指示機能の導入</h2>
+        <div class="summary"><p>Gemini APIのInteractions APIで会話途中のシステム指示やツール変更がプレビュー公開されました。</p><p>プロンプトキャッシュを無効化せずにセッション途中で新しいルール設定や利用可能ツールの変更が可能です。</p><p>これにより長時間の会話エージェント運用におけるコスト増加と応答遅延を大幅に削減することができます。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>会話途中でシステム指示やツール変更を行ってもプロンプトキャッシュが無効化されず、低コストかつ低遅延で指示の更新ができるようになりました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">Gemini API</span><span class="term-desc">Googleが提供する先進的な生成AIモデルをアプリケーションから利用するための開発者向けAPI。</span></div><div class="term"><span class="term-name">プロンプトキャッシュ</span><span class="term-desc">過去の入力テキストの計算結果を一時保存し、次回以降の処理速度向上とコスト削減を図る仕組み。</span></div></div>
+        <a class="link" href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n2" style="--n:2">
+        <div class="entry-meta">
+          <span class="rank" data-level="A">A</span>
+          <span class="source">Hugging Face Blog</span>
+        </div>
+        <p class="original">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</p>
+        <h2 class="translated">Molmo 3：オープンなビジョン言語モデルに3D理解とグラウンディングをもたらす</h2>
+        <div class="summary"><p>3D空間理解とグラウンディング機能を備えたオープンビジョン言語モデル「Molmo 3」が公開されました。</p><p>画像の奥行き推論や表面方向の特定、複数視点での同一点認識やセグメンテーションに対応しています。</p><p>4Bと8Bのモデル重み、学習用データセット、トレーニングコードがオープンソースとして提供されます。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>従来の2D視覚理解にとどまらず、単一のオープンモデルで高精度な3D空間認識やセグメンテーション、身体的推論を可能にしました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">ビジョン言語モデル（VLM）</span><span class="term-desc">画像や動画などの視覚情報とテキスト言語情報を同時に理解・処理できる人工知能モデル。</span></div><div class="term"><span class="term-name">グラウンディング</span><span class="term-desc">テキストによる指示や説明を、画像・動画内の具体的な位置や対象オブジェクトと紐付ける技術。</span></div></div>
+        <a class="link" href="https://huggingface.co/blog/allenai/molmo3" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n3" style="--n:3">
+        <div class="entry-meta">
+          <span class="rank" data-level="A">A</span>
+          <span class="source">OpenAI News</span>
+        </div>
+        <p class="original">Intuit and OpenAI build NightFalcon to secure complex workflows</p>
+        <h2 class="translated">IntuitとOpenAIが複雑なワークフローを保護するNightFalconを構築</h2>
+        <div class="summary"><p>IntuitとOpenAIが複数サービスにまたがるコードや権限の脆弱性を検証するAIシステムを発表しました。</p><p>NightFalconはコードグラフを活用し、ビジネスロジックの欠陥やアクセス権限の不備を自動で検出します。</p><p>Intuitでの実運用で検出結果の87%が修正に至り、他社も利用できるようオープンソース化されました。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>複数サービスを横断する複雑なビジネスワークフローのセキュリティ脆弱性を、AIエージェントの検証プロセスにより高精度で自動検出・公開しました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">コードグラフ</span><span class="term-desc">プログラム全体の依存関係やデータの流れを構造化し、視覚的・論理的に解析しやすくしたデータ表現。</span></div><div class="term"><span class="term-name">オープンソース</span><span class="term-desc">ソフトウェアの設計図であるソースコードを無償で一般公開し、誰でも改変や再配布を行えるようにする仕組み。</span></div></div>
+        <a class="link" href="https://openai.com/business/customer-stories/intuit" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n4" style="--n:4">
+        <div class="entry-meta">
+          <span class="rank" data-level="C">C</span>
+          <span class="source">Googleニュース（生成AI）</span>
+        </div>
+        <p class="original">データ整備で誤解釈防止 那覇でフォーラム生成ＡＩ - 琉球新報デジタル</p>
+        <h2 class="translated">データ整備で誤解釈防止 那覇でフォーラム生成AI</h2>
+        <div class="summary"><p>沖縄県那覇市で生成AIの活用とデータ管理をテーマにしたフォーラムが開催されたことが報じられています。</p><p>生成AIが引き起こす誤解釈や誤情報を防ぐためのデータ整備の重要性について議論が行われました。</p><p>地域でのAI活用推進やビジネスにおけるデータ運用の最適化に向けた取り組みが紹介されています。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>生成AIの出力精度向上と誤解釈防止に向けた、適切なデータ整備の必要性と地域フォーラムでの議論内容を提示しています。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">ハルシネーション</span><span class="term-desc">AIが事実とは異なる情報や架空の回答を、あたかも正しい情報のように生成してしまう現象。</span></div></div>
+        <a class="link" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtQnV6Z1NwTndHQ3FweF9MNVFkUXppbnNMdlU0b2h3NFNVV0p3UnBYUS1NSmw4bUwteFZfOWJmWjdlTGRhRG5kVWd5aVBBcUhQUHM1cEtORndfX0xKbThFeDZB?oc=5" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n5" style="--n:5">
+        <div class="entry-meta">
+          <span class="rank" data-level="C">C</span>
+          <span class="source">Googleニュース（生成AI）</span>
+        </div>
+        <p class="original">はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』 - 日経BOOKプラス</p>
+        <h2 class="translated">はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』</h2>
+        <div class="summary"><p>書籍『データ分析の未来 生成AIが実現する「データで成果を出す組織」』の導入部分が公開されました。</p><p>生成AIを活用してデータ分析を行い、組織全体として成果を出すための視点やアプローチを解説しています。</p><p>ビジネス現場においてAIを用いたデータ活用を効果的に進めるためのポイントや背景が説かれています。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>生成AIによるデータ分析の変革と、それを組織の成果に繋げる手法をまとめた書籍の導入コンテンツを提供しています。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">データ分析</span><span class="term-desc">収集したデータを整理・加工・分析し、意思決定や問題解決に役立つ知見を抽出するプロセス。</span></div></div>
+        <a class="link" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBhaVJFV2VKMHRxUC1MNGYzaEJBWXhvd3hnSG5hSHl1aGpDQlZEZmtfXzNEdlRjWjM5MWpOTzNpWERwRGRRcjlDTVMyc2dhT3dibEJpUWtxMHYzTF9uMWV0azUtT2pjMFhHdTlXUg?oc=5" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+    <footer class="foot">
+      <p class="foot-label">過去の分</p>
+      <nav class="archive"><a href="../log/2026-12-04.html">12/04</a><a href="../log/2026-12-03.html">12/03</a><a href="../log/2026-12-01.html">12/01</a><a href="../log/2026-11-30.html">11/30</a><a href="../log/2026-11-29.html">11/29</a><a href="../log/2026-11-28.html">11/28</a><a href="../log/2026-11-27.html">11/27</a><a href="../log/2026-11-26.html">11/26</a><a href="../log/2026-11-25.html">11/25</a><a href="../log/2026-11-24.html">11/24</a><a href="../log/2026-11-23.html">11/23</a><a href="../log/2026-11-22.html">11/22</a><a href="../log/2026-11-21.html">11/21</a><a href="../log/2026-11-20.html">11/20</a></nav>
+    </footer>
+  </main>
+</body>
+</html>

@@ -26,77 +26,77 @@
       <article class="entry" id="n1" style="--n:1">
         <div class="entry-meta">
           <span class="rank" data-level="A">A</span>
-          <span class="source">Google AI Blog</span>
+          <span class="source">Hugging Face Blog</span>
         </div>
-        <p class="original">Introducing mid-conversation instructions in the Gemini API</p>
-        <h2 class="translated">Gemini APIにおける会話途中での指示機能の導入</h2>
-        <div class="summary"><p>Gemini APIのInteractions APIで会話途中のシステム指示やツール変更がプレビュー公開されました。</p><p>プロンプトキャッシュを無効化せずにセッション途中で新しいルール設定や利用可能ツールの変更が可能です。</p><p>これにより長時間の会話エージェント運用におけるコスト増加と応答遅延を大幅に削減することができます。</p></div>
+        <p class="original">Welcome Qwen 4: Cutting-edge intelligence on-device</p>
+        <h2 class="translated">「Qwen 4」の登場：デバイス上で動作する最先端インテリジェンス</h2>
+        <div class="summary"><p>アリババのQwenチームが、オープンソースのマルチモーダルMoEモデル「Qwen4-35B-A3B」を公開。</p><p>テキスト・画像・動画の入力と100万トークンの文脈に対応し、アクティブパラメーターは約38億。</p><p>TransformersやvLLMなどの主要ライブラリで即座に利用可能で、量子化版や推論調整機能も提供。</p></div>
         <div class="diff">
           <span class="diff-label">何が変わったか</span>
-          <p>会話途中でシステム指示やツール変更を行ってもプロンプトキャッシュが無効化されず、低コストかつ低遅延で指示の更新ができるようになりました。</p>
+          <p>プレビュー版Qwen3.8-Flash-Nextのハイブリッド構造を実用化し、N-gram埋め込み層（PLE）などを採用して推論効率と処理性能を大幅に改善した。</p>
         </div>
-        <div class="terms"><div class="term"><span class="term-name">Gemini API</span><span class="term-desc">Googleが提供する先進的な生成AIモデルをアプリケーションから利用するための開発者向けAPI。</span></div><div class="term"><span class="term-name">プロンプトキャッシュ</span><span class="term-desc">過去の入力テキストの計算結果を一時保存し、次回以降の処理速度向上とコスト削減を図る仕組み。</span></div></div>
-        <a class="link" href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">原文を読む</a>
+        <div class="terms"><div class="term"><span class="term-name">MoE (Mixture-of-Experts)</span><span class="term-desc">複数の専門家ネットワークを切り替えて処理し、計算量を抑えつつモデルの表現力を高めるアーキテクチャ。</span></div><div class="term"><span class="term-name">PLE (Per-Layer N-gram Embedding)</span><span class="term-desc">直前のトークン系列パターンを効率的にエンコードし、文脈表現能力を補強する埋め込み層技術。</span></div></div>
+        <a class="link" href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">原文を読む</a>
       </article>
       <article class="entry" id="n2" style="--n:2">
         <div class="entry-meta">
-          <span class="rank" data-level="A">A</span>
-          <span class="source">Hugging Face Blog</span>
+          <span class="rank" data-level="B">B</span>
+          <span class="source">OpenAI News</span>
         </div>
-        <p class="original">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</p>
-        <h2 class="translated">Molmo 3：オープンなビジョン言語モデルに3D理解とグラウンディングをもたらす</h2>
-        <div class="summary"><p>3D空間理解とグラウンディング機能を備えたオープンビジョン言語モデル「Molmo 3」が公開されました。</p><p>画像の奥行き推論や表面方向の特定、複数視点での同一点認識やセグメンテーションに対応しています。</p><p>4Bと8Bのモデル重み、学習用データセット、トレーニングコードがオープンソースとして提供されます。</p></div>
+        <p class="original">How we measure alignment</p>
+        <h2 class="translated">OpenAIが語る「AIのアライメントをどう測定するか」</h2>
+        <div class="summary"><p>OpenAIはAIが意図通りに動作するかを評価するため、アライメント測定の3つのアプローチを解説。</p><p>静的評価、本番環境での行動観察、敵対的AIエージェントによる検証を組み合わせてリスクを把握。</p><p>評価を意識したAIの振る舞い変化などの課題に対処し、モデルの安全性を多角的に向上させている。</p></div>
         <div class="diff">
           <span class="diff-label">何が変わったか</span>
-          <p>従来の2D視覚理解にとどまらず、単一のオープンモデルで高精度な3D空間認識やセグメンテーション、身体的推論を可能にしました。</p>
+          <p>単一のベンチマーク評価だけでなく、本番環境の観察や敵対的AIによる検証を併用してアライメント評価の精度を高めるフレームワークを示した。</p>
         </div>
-        <div class="terms"><div class="term"><span class="term-name">ビジョン言語モデル（VLM）</span><span class="term-desc">画像や動画などの視覚情報とテキスト言語情報を同時に理解・処理できる人工知能モデル。</span></div><div class="term"><span class="term-name">グラウンディング</span><span class="term-desc">テキストによる指示や説明を、画像・動画内の具体的な位置や対象オブジェクトと紐付ける技術。</span></div></div>
-        <a class="link" href="https://huggingface.co/blog/allenai/molmo3" target="_blank" rel="noopener">原文を読む</a>
+        <div class="terms"><div class="term"><span class="term-name">アライメント (Alignment)</span><span class="term-desc">AIモデルを人間の意図や倫理的ガイドラインに従って安全かつ正確に動作させるための調整のこと。</span></div><div class="term"><span class="term-name">静的評価 (Static Evals)</span><span class="term-desc">既知のリスクや誤動作を検証するために、固定されたタスクや環境でモデルの応答を評価するテスト手法。</span></div></div>
+        <a class="link" href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">原文を読む</a>
       </article>
       <article class="entry" id="n3" style="--n:3">
         <div class="entry-meta">
-          <span class="rank" data-level="A">A</span>
-          <span class="source">OpenAI News</span>
+          <span class="rank" data-level="C">C</span>
+          <span class="source">GIGAZINE</span>
         </div>
-        <p class="original">Intuit and OpenAI build NightFalcon to secure complex workflows</p>
-        <h2 class="translated">IntuitとOpenAIが複雑なワークフローを保護するNightFalconを構築</h2>
-        <div class="summary"><p>IntuitとOpenAIが複数サービスにまたがるコードや権限の脆弱性を検証するAIシステムを発表しました。</p><p>NightFalconはコードグラフを活用し、ビジネスロジックの欠陥やアクセス権限の不備を自動で検出します。</p><p>Intuitでの実運用で検出結果の87%が修正に至り、他社も利用できるようオープンソース化されました。</p></div>
+        <p class="original">OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気</p>
+        <h2 class="translated">OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気</h2>
+        <div class="summary"><p>OpenAIの調査によると、企業によるAIへのリクエスト送信数が約7カ月間で大きく増加した。</p><p>特に高度な思考を行う大規模推論モデルへの週間リクエスト数は、同期間中に約3.5倍へ急増。</p><p>技術系部門での利用頻度が高く、ベンチマーク性能の改善が実ビジネスでの利用拡大に直接寄与している。</p></div>
         <div class="diff">
           <span class="diff-label">何が変わったか</span>
-          <p>複数サービスを横断する複雑なビジネスワークフローのセキュリティ脆弱性を、AIエージェントの検証プロセスにより高精度で自動検出・公開しました。</p>
+          <p>2026年4月から11月までの企業のAI利用データを分析し、特に思考・推論を担当するモデルへの需要が急速に高まっている実態を明らかにした。</p>
         </div>
-        <div class="terms"><div class="term"><span class="term-name">コードグラフ</span><span class="term-desc">プログラム全体の依存関係やデータの流れを構造化し、視覚的・論理的に解析しやすくしたデータ表現。</span></div><div class="term"><span class="term-name">オープンソース</span><span class="term-desc">ソフトウェアの設計図であるソースコードを無償で一般公開し、誰でも改変や再配布を行えるようにする仕組み。</span></div></div>
-        <a class="link" href="https://openai.com/business/customer-stories/intuit" target="_blank" rel="noopener">原文を読む</a>
+        <div class="terms"><div class="term"><span class="term-name">推論モデル (Reasoning Model)</span><span class="term-desc">回答を出力する前に段階的な思考プロセスを挟むことで、複雑な問題解決能力を高めたAIモデル。</span></div><div class="term"><span class="term-name">フロンティアモデル (Frontier Model)</span><span class="term-desc">最先端の技術と規模を備え、非常に高度で複雑なタスクをこなす最高峰の生成AIモデル。</span></div></div>
+        <a class="link" href="https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/" target="_blank" rel="noopener">原文を読む</a>
       </article>
       <article class="entry" id="n4" style="--n:4">
         <div class="entry-meta">
-          <span class="rank" data-level="C">C</span>
-          <span class="source">Googleニュース（生成AI）</span>
+          <span class="rank" data-level="A">A</span>
+          <span class="source">CNET Japan</span>
         </div>
-        <p class="original">データ整備で誤解釈防止 那覇でフォーラム生成ＡＩ - 琉球新報デジタル</p>
-        <h2 class="translated">データ整備で誤解釈防止 那覇でフォーラム生成AI</h2>
-        <div class="summary"><p>沖縄県那覇市で生成AIの活用とデータ管理をテーマにしたフォーラムが開催されたことが報じられています。</p><p>生成AIが引き起こす誤解釈や誤情報を防ぐためのデータ整備の重要性について議論が行われました。</p><p>地域でのAI活用推進やビジネスにおけるデータ運用の最適化に向けた取り組みが紹介されています。</p></div>
+        <p class="original">Google、「AI検索」からサイトを除外する方法を案内　通常の検索結果はそのまま</p>
+        <h2 class="translated">Google、「AI検索」からサイトを除外する方法を案内　通常の検索結果はそのまま</h2>
+        <div class="summary"><p>Googleは、生成AIを用いた検索機能へのWebサイト掲載を拒否する設定方法を公式ガイドに追記。</p><p>Search Consoleから設定可能で、通常のGoogle検索の表示や検索順位には影響しない。</p><p>「AIによる概要」等の対象機能から除外されるが、モデルの学習拒否には別設定が必要となる。</p></div>
         <div class="diff">
           <span class="diff-label">何が変わったか</span>
-          <p>生成AIの出力精度向上と誤解釈防止に向けた、適切なデータ整備の必要性と地域フォーラムでの議論内容を提示しています。</p>
+          <p>Webサイト運営者が、通常の検索順位を維持したまま「AIによる概要」など生成AI機能への非表示・参照拒否を設定できるオプションを追加した。</p>
         </div>
-        <div class="terms"><div class="term"><span class="term-name">ハルシネーション</span><span class="term-desc">AIが事実とは異なる情報や架空の回答を、あたかも正しい情報のように生成してしまう現象。</span></div></div>
-        <a class="link" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtQnV6Z1NwTndHQ3FweF9MNVFkUXppbnNMdlU0b2h3NFNVV0p3UnBYUS1NSmw4bUwteFZfOWJmWjdlTGRhRG5kVWd5aVBBcUhQUHM1cEtORndfX0xKbThFeDZB?oc=5" target="_blank" rel="noopener">原文を読む</a>
+        <div class="terms"><div class="term"><span class="term-name">Search Console</span><span class="term-desc">Googleが提供する、Webサイトの検索表示パフォーマンスやインデックス状態を管理・確認するツール。</span></div><div class="term"><span class="term-name">AIによる概要 (AI Overviews)</span><span class="term-desc">検索結果の最上部に、複数ソースから生成AIが要約した回答を提示するGoogle検索の機能。</span></div></div>
+        <a class="link" href="https://japan.cnet.com/article/35255858/" target="_blank" rel="noopener">原文を読む</a>
       </article>
       <article class="entry" id="n5" style="--n:5">
         <div class="entry-meta">
-          <span class="rank" data-level="C">C</span>
-          <span class="source">Googleニュース（生成AI）</span>
+          <span class="rank" data-level="B">B</span>
+          <span class="source">CNET Japan</span>
         </div>
-        <p class="original">はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』 - 日経BOOKプラス</p>
-        <h2 class="translated">はじめに：『データ分析の未来 生成AIが実現する「データで成果を出す組織」』</h2>
-        <div class="summary"><p>書籍『データ分析の未来 生成AIが実現する「データで成果を出す組織」』の導入部分が公開されました。</p><p>生成AIを活用してデータ分析を行い、組織全体として成果を出すための視点やアプローチを解説しています。</p><p>ビジネス現場においてAIを用いたデータ活用を効果的に進めるためのポイントや背景が説かれています。</p></div>
+        <p class="original">インスタ、本物そっくりのAI動画を「おすすめ」から除外へ　ラベルなしが対象</p>
+        <h2 class="translated">インスタ、本物そっくりのAI動画を「おすすめ」から除外へ　ラベルなしが対象</h2>
+        <div class="summary"><p>Instagramは、本物そっくりのAI生成コンテンツでラベルのない投稿を「おすすめ」から除外する。</p><p>これまでの動画や音声に加え、写真のようにリアルなAI生成画像についてもラベル明記の対象に拡大。</p><p>未申告の投稿を繰り返した場合は、アカウント全体が推薦対象から外れる可能性があるため注意が必要。</p></div>
         <div class="diff">
           <span class="diff-label">何が変わったか</span>
-          <p>生成AIによるデータ分析の変革と、それを組織の成果に繋げる手法をまとめた書籍の導入コンテンツを提供しています。</p>
+          <p>AI利用ラベルの表示義務をリアルな写真風画像にも拡大し、ラベルのないコンテンツや違反アカウントを「おすすめ」枠から除外する運用方針を提示した。</p>
         </div>
-        <div class="terms"><div class="term"><span class="term-name">データ分析</span><span class="term-desc">収集したデータを整理・加工・分析し、意思決定や問題解決に役立つ知見を抽出するプロセス。</span></div></div>
-        <a class="link" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBhaVJFV2VKMHRxUC1MNGYzaEJBWXhvd3hnSG5hSHl1aGpDQlZEZmtfXzNEdlRjWjM5MWpOTzNpWERwRGRRcjlDTVMyc2dhT3dibEJpUWtxMHYzTF9uMWV0azUtT2pjMFhHdTlXUg?oc=5" target="_blank" rel="noopener">原文を読む</a>
+        <div class="terms"><div class="term"><span class="term-name">おすすめ (Recommendations)</span><span class="term-desc">ユーザーの関心に合わせて、フォローしていないアカウントの投稿を表示・提案する機能。</span></div><div class="term"><span class="term-name">Edits</span><span class="term-desc">Instagramと連携して動画や画像の編集・投稿を行えるMeta提供のコンテンツ作成アプリ。</span></div></div>
+        <a class="link" href="https://japan.cnet.com/article/35255854/" target="_blank" rel="noopener">原文を読む</a>
       </article>
     <footer class="foot">
       <p class="foot-label">過去の分</p>

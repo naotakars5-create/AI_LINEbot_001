@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Digest 2026-12-17</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="rail"><span class="rail-date">2026.12.17</span></div>
+  <main>
+    <header class="head">
+      <p class="eyebrow">AI DIGEST</p>
+      <h1>12月17日<span class="wd">（木）</span></h1>
+      <p class="lede">今朝の5本。海外の一次情報と国内の動きを、日本語に直して並べています。</p>
+      <p class="legend">
+        <span class="rank" data-level="A">A</span>すぐ使える
+        <span class="rank" data-level="B">B</span>知っておく
+        <span class="rank" data-level="C">C</span>参考
+      </p>
+    </header>
+    
+      <article class="entry" id="n1" style="--n:1">
+        <div class="entry-meta">
+          <span class="rank" data-level="A">A</span>
+          <span class="source">Google DeepMind Blog</span>
+        </div>
+        <p class="original">Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</p>
+        <h2 class="translated">Gemini Live 1とGemini Live Duplex 1による自然な会話の最先端の推進</h2>
+        <div class="summary"><p>Googleはリアルタイム音声・映像会話モデルGemini Live 1とLive Duplex 1を発表しました。</p><p>70以上の言語に対応する汎用モデルと、見る・聞く・話すを同時にこなす全双方向モデルで構成されます。</p><p>Google AI StudioやLive Interactions APIを通じ、本日から利用を開始できます。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>Gemini 4 Liveを基盤に刷新し、見る・聞く・話すを同時並行で行えるフル双方向会話機能や最新のベンチマーク性能を実現しました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">フルデュプレックス (Full-duplex)</span><span class="term-desc">送信と受信を同時に行い、相手の話を聞きながら同時に話すことができる全双方向通信方式。</span></div><div class="term"><span class="term-name">コンテキストキャッシュ (Implicit context caching)</span><span class="term-desc">長時間の会話セッションにおいて入力済みの文脈データを再利用し、処理費用を大幅に削減する技術。</span></div></div>
+        <a class="link" href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n2" style="--n:2">
+        <div class="entry-meta">
+          <span class="rank" data-level="B">B</span>
+          <span class="source">Hugging Face Blog</span>
+        </div>
+        <p class="original">tokenizers v1.0.0: Faster. Correct. Everywhere.</p>
+        <h2 class="translated">tokenizers v1.0.0：より速く、正確に、あらゆる場所で</h2>
+        <div class="summary"><p>Hugging Faceは自然言語処理向けTokenizersライブラリのバージョン1.0.0を正式リリースしました。</p><p>前バージョンから最大50倍の高速化を達成しつつ、既存エンコード結果との99.99%の互換性を保持します。</p><p>WebAssembly対応が追加され、ブラウザやエッジデバイス上でも軽量に動作可能となりました。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>前安定版(0.23)と比較して最大50倍の高速化を実現し、WebAssembly対応やメモリ使用量の大幅削減が組み込まれました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">トークナイザー (Tokenizer)</span><span class="term-desc">テキストをAIモデルが処理可能な最小単位（トークン）の数値データに分割・変換する処理系。</span></div><div class="term"><span class="term-name">WebAssembly (Wasm)</span><span class="term-desc">Webブラウザ上で高速かつ安全にプログラムを動かすためのバイナリ命令フォーマット規格。</span></div></div>
+        <a class="link" href="https://huggingface.co/blog/tokenizers-v1-release" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n3" style="--n:3">
+        <div class="entry-meta">
+          <span class="rank" data-level="B">B</span>
+          <span class="source">OpenAI News</span>
+        </div>
+        <p class="original">Dynamic Weird Machine Programming</p>
+        <h2 class="translated">動的ウィアードマシン・プログラミング</h2>
+        <div class="summary"><p>OpenAIはAIを用いて標的環境の状況に応じた攻撃コードを自動生成する新たな脆弱性攻撃手法を発表しました。</p><p>従来は困難だった複雑なメモリ状態でも、AIが動的にペイロードを調整して確実に攻撃を成功させます。</p><p>防御側に対しては、AIを活用した検証の導入や脆弱性評価基準の見直しを求めています。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>AIが標的の動的なメモリ状況を解析してリアルタイムに攻撃コードを調整する、新しいエクスプロイト手法の概念を示しました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">エクスプロイト (Exploit)</span><span class="term-desc">ソフトウェアの不具合や脆弱性を突いて不正な動作やシステム侵入を引き起こすプログラム。</span></div><div class="term"><span class="term-name">ヒープオーバーフロー (Heap Overflow)</span><span class="term-desc">プログラムが動的に確保するメモリ領域（ヒープ）の境界を超えてデータを書き込んでしまう脆弱性。</span></div></div>
+        <a class="link" href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n4" style="--n:4">
+        <div class="entry-meta">
+          <span class="rank" data-level="A">A</span>
+          <span class="source">ITmedia AI+</span>
+        </div>
+        <p class="original">「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう</p>
+        <h2 class="translated">「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう</h2>
+        <div class="summary"><p>AnthropicはMicrosoft Outlook上でAI「Claude」を利用できるアドインの正式提供を開始しました。</p><p>サイドバーからメール要約や返信案作成が可能で、WordやPowerPoint用アドインとあわせ正式版が揃いました。</p><p>指示内容のフィードバック保存など新機能も追加され、Claudeの全有料プランで利用可能です。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>パブリックβ版から正式版へ移行し、フィードバック学習機能の追加とともにExcel・Word・PowerPointアドインとあわせ正式版が揃いました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">アドイン (Add-in)</span><span class="term-desc">特定のアプリケーションソフトに新たな機能や操作性を追加・拡張するためのプラグイン機能。</span></div><div class="term"><span class="term-name">パブリックβ (Public Beta)</span><span class="term-desc">製品の正式公開前に一般ユーザーへ広くテスト公開し、問題洗い出しや意見収集を行う段階。</span></div></div>
+        <a class="link" href="https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+      <article class="entry" id="n5" style="--n:5">
+        <div class="entry-meta">
+          <span class="rank" data-level="B">B</span>
+          <span class="source">Googleニュース（生成AI）</span>
+        </div>
+        <p class="original">NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供 自社サービスへの組み込みも推進 - Yahoo!ニュース</p>
+        <h2 class="translated">NRI、生成AIゲートウェイ「LiteLLM」の商用ライセンスと日本語サポートを提供 自社サービスへの組み込みも推進</h2>
+        <div class="summary"><p>野村総合研究所（NRI）は生成AIゲートウェイ「LiteLLM」の商用ライセンス提供を開始しました。</p><p>日本語による技術サポートを提供するほか、自社サービスへの機能組み込みも進める方針です。</p><p>企業におけるオープンソース系LLM管理基盤の安全かつ円滑な導入・運用を支援します。</p></div>
+        <div class="diff">
+          <span class="diff-label">何が変わったか</span>
+          <p>オープンソースの生成AIゲートウェイ「LiteLLM」について、NRIが商用ライセンス販売および日本語技術サポートの提供を開始しました。</p>
+        </div>
+        <div class="terms"><div class="term"><span class="term-name">生成AIゲートウェイ (AI Gateway)</span><span class="term-desc">複数のLLM APIやAIモデルへのアクセスや認証、利用監視を一元管理・最適化する統合基盤システム。</span></div><div class="term"><span class="term-name">商用ライセンス (Commercial License)</span><span class="term-desc">ソフトウェアを商用目的や企業インフラ内で安全・合法的に利用・再配布するための権利許諾契約。</span></div></div>
+        <a class="link" href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5uY1VqQ1JoeHZ0SWdGd0VDcjJpS0tSSDdMakJjcHJ1M21pZUFzVG9nT3RCYlR0ZzdjRmxIVUJJc21RdGgtWXJOLWFCa2cxNkp0ZEQ0MjFxWDJsVHRjMFVqM0h1ZDdxdm9IV3FYRThyM3VxNHQ1ZlVxbkZhQ3RJQXM?oc=5" target="_blank" rel="noopener">原文を読む</a>
+      </article>
+    <footer class="foot">
+      <p class="foot-label">過去の分</p>
+      <nav class="archive"><a href="../log/2026-12-17.html">12/17</a><a href="../log/2026-12-16.html">12/16</a><a href="../log/2026-12-14.html">12/14</a><a href="../log/2026-12-13.html">12/13</a><a href="../log/2026-12-12.html">12/12</a><a href="../log/2026-12-11.html">12/11</a><a href="../log/2026-12-10.html">12/10</a><a href="../log/2026-12-09.html">12/09</a><a href="../log/2026-12-08.html">12/08</a><a href="../log/2026-12-07.html">12/07</a><a href="../log/2026-12-06.html">12/06</a><a href="../log/2026-12-05.html">12/05</a><a href="../log/2026-12-04.html">12/04</a><a href="../log/2026-12-03.html">12/03</a></nav>
+    </footer>
+  </main>
+</body>
+</html>
